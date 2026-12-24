@@ -1,8 +1,8 @@
 {
   "notes": "앱 홈을 새로 정리했어요. 영상은 홈에서 열어요. 연결이 안 될 때 안내를 고쳤어요.",
   "ios": {
-    "build": 20,
-    "version": "1.0.0 (20)",
+    "build": 32,
+    "version": "1.0.0 (32)",
     "url": "https://testflight.apple.com/join/6D3A3Gxb"
   },
   "android": {
